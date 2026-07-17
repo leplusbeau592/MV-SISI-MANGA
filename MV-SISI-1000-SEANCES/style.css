@@ -1,0 +1,186 @@
+body {
+
+    margin: 0;
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f7ff;
+
+    text-align: center;
+
+}
+
+
+h1 {
+
+    color: #0b2a5b;
+
+    font-size: 35px;
+
+}
+
+
+
+#numeroEpisode {
+
+    margin-top: 20px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #555;
+
+}
+
+
+
+#manga {
+
+    background: white;
+
+    max-width: 800px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+#manga h2 {
+
+    color: #d63384;
+
+    font-size: 30px;
+
+}
+
+
+
+#manga h3 {
+
+    color: #0b2a5b;
+
+    font-size: 22px;
+
+}
+
+
+
+.dialogues {
+
+    text-align: left;
+
+    margin-top: 20px;
+
+}
+
+
+
+.dialogues p {
+
+    background: #f8f9ff;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    margin: 12px 0;
+
+    font-size: 18px;
+
+    line-height: 1.5;
+
+}
+
+
+
+.dialogues b {
+
+    color: #d63384;
+
+}
+
+
+
+.boutons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+}
+
+
+
+button {
+
+    background: #0b2a5b;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 30px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+}
+
+
+
+button:hover {
+
+    background: #d63384;
+
+}
+
+
+
+@media(max-width:600px){
+
+
+body{
+
+padding:10px;
+
+}
+
+
+h1{
+
+font-size:25px;
+
+}
+
+
+#manga{
+
+padding:15px;
+
+}
+
+
+button{
+
+padding:12px 20px;
+
+font-size:15px;
+
+}
+
+
+}
