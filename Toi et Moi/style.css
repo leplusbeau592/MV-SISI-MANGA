@@ -1,0 +1,240 @@
+/* =========================
+   MV & Sisi - Style Manga
+========================= */
+
+
+body {
+
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #f8efff;
+
+    text-align: center;
+
+    color: #333;
+
+}
+
+
+
+/* En-tête */
+
+header {
+
+    background: #6a0dad;
+
+    color: white;
+
+    padding: 30px;
+
+    box-shadow: 0 5px 15px #aaa;
+
+}
+
+
+h1 {
+
+    font-size: 40px;
+
+}
+
+
+
+/* Sections */
+
+.accueil,
+.scene,
+.monde,
+.personnages {
+
+
+    background: white;
+
+    width: 80%;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 5px 15px #ddd;
+
+    animation: apparition 1s;
+
+}
+
+
+
+/* Titres */
+
+h2 {
+
+    color: #8a2be2;
+
+}
+
+
+
+/* Boutons épisodes */
+
+button {
+
+
+    background: #8a2be2;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 25px;
+
+    margin: 8px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+
+    transition: 0.3s;
+
+}
+
+
+
+button:hover {
+
+
+    transform: scale(1.1);
+
+    background: #5b008f;
+
+}
+
+
+
+/* Moments de la journée */
+
+
+.matin {
+
+
+    background: #fff7d6;
+
+}
+
+
+
+.midi {
+
+
+    background: #fff;
+
+}
+
+
+
+.soir {
+
+
+    background: #e8e5ff;
+
+}
+
+
+
+/* Lieux */
+
+
+.lieux {
+
+    font-size: 20px;
+
+    line-height: 40px;
+
+}
+
+
+
+/* Animation apparition */
+
+
+@keyframes apparition {
+
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+
+}
+
+
+
+/* Effet fleurs */
+
+.fleur {
+
+
+    animation: bouger 3s infinite;
+
+}
+
+
+
+@keyframes bouger {
+
+
+    0% {
+
+        transform: rotate(0deg);
+
+    }
+
+
+    50% {
+
+        transform: rotate(10deg);
+
+    }
+
+
+    100% {
+
+        transform: rotate(0deg);
+
+    }
+
+
+}
+
+
+
+/* Texte manga */
+
+
+p {
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+}

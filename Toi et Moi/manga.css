@@ -1,0 +1,134 @@
+body {
+
+margin:0;
+
+background:#fcecff;
+
+font-family:Arial;
+
+text-align:center;
+
+}
+
+
+
+h1 {
+
+color:#9b2cff;
+
+font-size:45px;
+
+}
+
+
+
+.scene {
+
+height:300px;
+
+margin:20px auto;
+
+width:80%;
+
+background:#dff5ff;
+
+border:5px solid black;
+
+border-radius:20px;
+
+font-size:40px;
+
+padding-top:40px;
+
+}
+
+
+
+.personnage {
+
+font-size:120px;
+
+margin:20px;
+
+animation:apparition 1s;
+
+}
+
+
+
+.bulle {
+
+
+width:60%;
+
+margin:auto;
+
+background:white;
+
+border:4px solid black;
+
+border-radius:30px;
+
+padding:20px;
+
+font-size:22px;
+
+
+}
+
+
+
+button {
+
+
+margin:15px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:30px;
+
+background:#9b2cff;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+
+}
+
+
+
+button:hover {
+
+transform:scale(1.1);
+
+}
+
+
+
+@keyframes apparition {
+
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
